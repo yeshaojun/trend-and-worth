@@ -8,6 +8,9 @@
 - [研究与工程原则](docs/PRINCIPLES.md)：数据、判断、AI 使用与开发规范。
 - [AI 开发入口](AGENTS.md)：每次开发前需要读取和遵循的要求。
 - [项目记忆](MEMORY.md)：已确认决策、当前状态与待定事项。
+- [行业与开源调研](docs/research/2026-12-18-landscape.md)：代表性产品、开源实现、数据资源与可借鉴的方法。
+- [功能与技术蓝图](docs/BLUEPRINT.md)：目标体验、模块功能、指标、数据和 AI 流程。
+- [分期路线图](docs/ROADMAP.md)：五期交付、验收条件、工作量和预算估算。
 
 ## 项目定位
 
@@ -34,7 +37,10 @@ trend-and-worth/
 ├── MEMORY.md                   # 持久项目记忆
 ├── docs/
 │   ├── VISION.md               # 项目愿景与目的
-│   └── PRINCIPLES.md           # 研究与工程原则
+│   ├── PRINCIPLES.md           # 研究与工程原则
+│   ├── BLUEPRINT.md            # 功能与技术建议
+│   ├── ROADMAP.md              # 分期交付与验收
+│   └── research/              # 行业调研与版本核验
 ├── modules/
 │   ├── trend/                  # 趋势观察
 │   │   ├── README.md

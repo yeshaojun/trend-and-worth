@@ -1,0 +1,33 @@
+# 开源项目核验记录
+
+核验日期：2026-12-18。通过 GitHub API 核对仓库、默认分支提交、归档状态及许可文件，并阅读 README；部分项目另静态抽查目录及源文件声明与说明，入口见[调研报告](2026-12-18-landscape.md#后续开发可直接阅读的代码入口)。此记录仅证明查阅的版本与文件，不代表已经安装、运行或通过安全与业务验收。所有下列仓库在查询时均未标记归档。
+
+“最近推送”是仓库元数据中的 `pushed_at`，不等于最新正式版本发布日期，也不能单独证明维护质量。SHA 是本次读取默认分支时记录的提交；采用具体组件时仍需固定发布版本与依赖锁文件，并重新核对相关文件及模型、数据许可。
+
+| 仓库 | 默认分支提交 | 最近推送（UTC 日期） | 代码许可概况 | 固定版本资料 |
+| --- | --- | --- | --- | --- |
+| [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | [`f45ebb2acc`](https://github.com/AI4Finance-Foundation/FinGPT/commit/f45ebb2accc4f7d60359fa4e9966cf59a910af53) | 2026-12-15 | MIT | [README](https://github.com/AI4Finance-Foundation/FinGPT/blob/f45ebb2accc4f7d60359fa4e9966cf59a910af53/README.md) · [LICENSE](https://github.com/AI4Finance-Foundation/FinGPT/blob/f45ebb2accc4f7d60359fa4e9966cf59a910af53/LICENSE) |
+| [AI4Finance-Foundation/FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | [`b22459c0a7`](https://github.com/AI4Finance-Foundation/FinRobot/commit/b22459c0a7dcabb3113097f82fa9461534d428f3) | 2026-12-15 | Apache-2.0 | [README](https://github.com/AI4Finance-Foundation/FinRobot/blob/b22459c0a7dcabb3113097f82fa9461534d428f3/README.md) · [LICENSE](https://github.com/AI4Finance-Foundation/FinRobot/blob/b22459c0a7dcabb3113097f82fa9461534d428f3/LICENSE) |
+| [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | [`97d575ea36`](https://github.com/openbq-org/OpenBB/commit/97d575ea360144bafb71e986040f27f9df5d6cef) | 2026-11-29 | Apache-2.0（LICENSE 正文；API 为 NOASSERTION） | [README](https://github.com/openbq-org/OpenBB/blob/97d575ea360144bafb71e986040f27f9df5d6cef/README.md) · [LICENSE](https://github.com/openbq-org/OpenBB/blob/97d575ea360144bafb71e986040f27f9df5d6cef/LICENSE) |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | [`1d94c9c3a8`](https://github.com/TauricResearch/TradingAgents/commit/1d94c9c3a81567987d56b14b093f98fa995b71cd) | 2026-12-15 | Apache-2.0 | [README](https://github.com/TauricResearch/TradingAgents/blob/1d94c9c3a81567987d56b14b093f98fa995b71cd/README.md) · [LICENSE](https://github.com/TauricResearch/TradingAgents/blob/1d94c9c3a81567987d56b14b093f98fa995b71cd/LICENSE) |
+| [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | [`22b11ea4cb`](https://github.com/ZhuLinsen/daily_stock_analysis/commit/22b11ea4cb38df184fceb374ee510eb18da0d208) | 2026-12-17 | MIT | [README](https://github.com/ZhuLinsen/daily_stock_analysis/blob/22b11ea4cb38df184fceb374ee510eb18da0d208/README.md) · [LICENSE](https://github.com/ZhuLinsen/daily_stock_analysis/blob/22b11ea4cb38df184fceb374ee510eb18da0d208/LICENSE) |
+| [akfamily/akshare](https://github.com/akfamily/akshare) | [`46b622e330`](https://github.com/akfamily/akshare/commit/46b622e3301f5a441aa5fd9677ec1deba1ab7c3b) | 2026-12-16 | MIT | [README](https://github.com/akfamily/akshare/blob/46b622e3301f5a441aa5fd9677ec1deba1ab7c3b/README.md) · [LICENSE](https://github.com/akfamily/akshare/blob/46b622e3301f5a441aa5fd9677ec1deba1ab7c3b/LICENSE) |
+| [docling-project/docling](https://github.com/docling-project/docling) | [`f0518075a1`](https://github.com/docling-project/docling/commit/f0518075a145efacbf77c40cee149ddf3a53797c) | 2026-12-18 | MIT | [README](https://github.com/docling-project/docling/blob/f0518075a145efacbf77c40cee149ddf3a53797c/README.md) · [LICENSE](https://github.com/docling-project/docling/blob/f0518075a145efacbf77c40cee149ddf3a53797c/LICENSE) |
+| [hsliuping/TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | [`7f7afac616`](https://github.com/hsliuping/TradingAgents-CN/commit/7f7afac61695d599edb7b579af004c236d940aa2) | 2026-12-02 | 混合：Apache-2.0 + 专有目录 | [README](https://github.com/hsliuping/TradingAgents-CN/blob/7f7afac61695d599edb7b579af004c236d940aa2/README.md) · [LICENSE](https://github.com/hsliuping/TradingAgents-CN/blob/7f7afac61695d599edb7b579af004c236d940aa2/LICENSE) |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | [`85fa9acec5`](https://github.com/infiniflow/ragflow/commit/85fa9acec5128e6df158cabb180f9d2d2e81d99d) | 2026-12-18 | Apache-2.0 | [README](https://github.com/infiniflow/ragflow/blob/85fa9acec5128e6df158cabb180f9d2d2e81d99d/README.md) · [LICENSE](https://github.com/infiniflow/ragflow/blob/85fa9acec5128e6df158cabb180f9d2d2e81d99d/LICENSE) |
+| [microsoft/qlib](https://github.com/microsoft/qlib) | [`8a16503731`](https://github.com/microsoft/qlib/commit/8a165037314818e6d6b93dc165841e5582063a74) | 2026-12-09 | MIT | [README](https://github.com/microsoft/qlib/blob/8a165037314818e6d6b93dc165841e5582063a74/README.md) · [LICENSE](https://github.com/microsoft/qlib/blob/8a165037314818e6d6b93dc165841e5582063a74/LICENSE) |
+| [piklen/manmankan](https://github.com/piklen/manmankan) | [`ea612de66e`](https://github.com/piklen/manmankan/commit/ea612de66e5e5a03d811ee94928abbe71791d363) | 2026-12-16 | AGPL-3.0 | [README](https://github.com/piklen/manmankan/blob/ea612de66e5e5a03d811ee94928abbe71791d363/README.md) · [LICENSE](https://github.com/piklen/manmankan/blob/ea612de66e5e5a03d811ee94928abbe71791d363/LICENSE) |
+| [virattt/ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | [`4b9a91e472`](https://github.com/virattt/ai-hedge-fund/commit/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0) | 2026-12-08 | MIT | [README](https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/README.md) · [LICENSE](https://github.com/virattt/ai-hedge-fund/blob/4b9a91e472baa05fe7c6fed0804fee8370b2fdb0/LICENSE) |
+| [waditu/tushare](https://github.com/waditu/tushare) | [`093856995a`](https://github.com/waditu/tushare/commit/093856995af0811d3ebbe8c179b8febf4ae706f0) | 2024-03-13 | BSD-3-Clause | [README](https://github.com/waditu/tushare/blob/093856995af0811d3ebbe8c179b8febf4ae706f0/README.md) · [LICENSE](https://github.com/waditu/tushare/blob/093856995af0811d3ebbe8c179b8febf4ae706f0/LICENSE) |
+
+## 本次核验发现
+
+- OpenBB 原地址 `OpenBB-finance/OpenBB` 当前重定向到 `openbq-org/OpenBB`。GitHub 自动许可字段为 `NOASSERTION`，但所读 LICENSE 正文及 README 声明 Apache-2.0，因此记录人工核对结果，不沿用旧教程中的许可证印象。
+- TradingAgents 当前 README 以 CLI、数据/计算工具、模型连接与研究技能组织使用方式，不能默认与旧论文示例和旧 LangGraph 教程完全相同；数据服务依赖需要另外核验。
+- TradingAgents-CN 根 LICENSE 按目录区分授权：`tradingagents/` 等开源组件与 `app/`、`frontend/`、`core/` 等专有组件分别处理。本文不把整个项目称作完全开源应用。
+- FinRobot 当前 README 区分不同代际实现；其生产状态属于上游自述，本次未测试。核对复用对象时应具体到目录与提交。
+- TuShare SDK 仓库最近推送在 2024 年，而 Tushare Pro 官网仍有后续接口更新记录，二者维护信号不能混为一谈。
+- Docling 的 MIT 代码许可与所用模型权重许可分开；AKShare 的代码许可与接口、上游数据允许的使用范围分开。
+- manmankan 的 AGPL 许可需要在实际复用方式确定后评估义务；本轮只阅读研究思路与资料，没有复制实现。
+
+本轮没有引入上述项目代码、安装包或模型。正文中所有采用建议见[调研报告](2026-12-18-landscape.md)，拟议实现与验收见[蓝图](../BLUEPRINT.md)和[路线图](../ROADMAP.md)。
